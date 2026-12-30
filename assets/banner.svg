@@ -26,7 +26,19 @@
   </g>
   <rect width="1200" height="300" fill="url(#dots)"/>
   <rect width="1200" height="300" fill="url(#vg)"/>
-  <text x="70" y="112" font-family="Roboto,'Segoe UI',Arial,sans-serif" font-size="28" fill="#8fe9d0" letter-spacing="6">HOLA, SOY</text>
-  <text x="66" y="196" font-family="Roboto,'Segoe UI',Arial,sans-serif" font-size="92" font-weight="900" fill="url(#g1)">Lester García</text>
-  <text x="72" y="244" font-family="Roboto,'Segoe UI',Arial,sans-serif" font-size="24" fill="#e6f4ff" letter-spacing="2">Técnico en Desarrollo de Software</text>
+  <text x="70" y="108" font-family="Roboto,'Segoe UI',Arial,sans-serif" font-size="24" fill="#8fe9d0" letter-spacing="6">HOLA, SOY</text>
+  <text x="66" y="184" font-family="Roboto,'Segoe UI',Arial,sans-serif" font-size="72" font-weight="900" fill="url(#g1)">Lester García</text>
+  <text x="70" y="232" font-family="Roboto,'Segoe UI',Arial,sans-serif" font-size="22" fill="#e6f4ff" letter-spacing="1.5">Técnico en Desarrollo de Software</text>
+  <g>
+    <rect x="650" y="46" width="500" height="208" rx="14" fill="#0b1120" fill-opacity=".88" stroke="#00e5ff" stroke-opacity=".4"/>
+    <path d="M650 60a14 14 0 0 1 14-14h472a14 14 0 0 1 14 14v22H650z" fill="#16233a"/>
+    <circle cx="676" cy="64" r="5.5" fill="#ff5f57"/><circle cx="696" cy="64" r="5.5" fill="#febc2e"/><circle cx="716" cy="64" r="5.5" fill="#28c840"/>
+    <text x="900" y="69" text-anchor="middle" font-family="monospace" font-size="13" fill="#7f93b0">saludar.js</text>
+    <g font-family="monospace" font-size="19" xml:space="preserve">
+      <text x="676" y="124"><tspan fill="#7f93b0">1</tspan>  <tspan fill="#c084fc">function</tspan> <tspan fill="#00e5ff">saludar</tspan><tspan fill="#e6edf7">() {</tspan></text>
+      <text x="676" y="156"><tspan fill="#7f93b0">2</tspan>    <tspan fill="#c084fc">return</tspan> <tspan fill="#22c55e">"Construyamos</tspan></text>
+      <text x="676" y="188"><tspan fill="#7f93b0">3</tspan>      <tspan fill="#22c55e">algo juntos"</tspan><tspan fill="#e6edf7">;</tspan></text>
+      <text x="676" y="220"><tspan fill="#7f93b0">4</tspan>  <tspan fill="#e6edf7">}</tspan><rect x="736" y="204" width="10" height="20" fill="#00e5ff"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect></text>
+    </g>
+  </g>
 </svg>
